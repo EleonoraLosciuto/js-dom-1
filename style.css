@@ -10,3 +10,7 @@ img, button {
     text-align: center;
     margin: 0 auto 25px;
 }
+
+.hidden {
+    display: none;
+}
